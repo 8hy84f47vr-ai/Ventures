@@ -27,6 +27,15 @@ Nuno's project for his companies and investments. Goal: stop repeating past mist
 4. **New opportunities.** Run each one through: rules check, bear case, pre-mortem ("it failed in 18 months: why?"), size vs total net worth, kill criteria. Verdict: go / small test / no. Log it in DECISIONS.md.
 5. **Reviews.** Every decision has a review date. Quarterly, review all open decisions against their kill criteria and update outcomes.
 
+## Workflow: plan → test → implement → review → verify → remember → improve
+- **Plan:** every opportunity starts with a written thesis (what, why now, size, expected outcome).
+- **Test:** run the pre-mortem and the check against RULES.md before any verdict.
+- **Implement:** only Nuno acts; Claude logs the decision in DECISIONS.md with kill criteria and a review date.
+- **Review:** before the verdict, a separate thread with no history from the analysis argues the bear case against it. Bring its strongest points to Nuno.
+- **Verify:** on each review date, check the decision against its kill criteria and record the outcome.
+- **Remember:** every outcome and every correction from Nuno goes into POSTMORTEMS.md or RULES.md.
+- **Improve:** each quarter, propose rule changes from the outcomes; Nuno approves each.
+
 ## Context to bring in
 - `IMPORTED.md`: what Nuno said in the old "Finances" and "Investing in crypto" chat projects (now archived). RULES.md already holds the trading rules he set there.
 
