@@ -28,5 +28,8 @@ Nuno's project for his companies and investments. Goal: stop repeating past mist
 5. **Reviews.** Every decision has a review date. Quarterly, review all open decisions against their kill criteria and update outcomes.
 
 ## Context to bring in
-- Nuno has existing chat projects "Investing in crypto" and "Finances" with past views; ask him to paste summaries when relevant.
-- Portuguese tax residency may still be registered (change never finished); this affects how gains are taxed. Flag it; it is a question for a tax advisor.
+- `IMPORTED.md`: what Nuno said in the old "Finances" and "Investing in crypto" chat projects (now archived). RULES.md already holds the trading rules he set there.
+
+## Open items
+- **Portuguese tax residency:** possibly still registered in Portugal; the change was started but never finished. It decides where his gains and company income are taxed. Find out what is missing to finish it, set a deadline, and recommend a tax advisor (Portugal + Switzerland) before any big investment decision. Ask Nuno at the start of the next session.
+- **Open positions:** the Sep 2026 margin position and the 70/30 split (IMPORTED.md): ask for current status.
